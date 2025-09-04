@@ -1,0 +1,5 @@
+0 Gorrion
+1 Paloma
+2 Pato
+3 Loro
+4 Pavo Real

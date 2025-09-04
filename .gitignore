@@ -1,0 +1,13 @@
+# Ignora la carpeta de entorno virtual y archivos grandes
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+*.sqlite3
+.DS_Store
+# Ignora archivos de configuración de VSCode
+.vscode/
+# Ignora archivos de sistema
+Thumbs.db
