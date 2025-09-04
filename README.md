@@ -13,20 +13,40 @@
 ---
 
 ## 📦 Requisitos
-- Python 3.8+
-- Discord API Token
-- Modelo Keras (`keras_model.h5`)
-- Archivo de etiquetas (`labels.txt`)
-- Dependencias:
-  - discord.py
-  - tensorflow
-  - pillow
-  - python-dotenv
 
-Instala las dependencias con:
+### Python y entorno virtual
+Este proyecto requiere **Python 3.10**. Se recomienda crear un entorno virtual:
+
 ```bash
-pip install -r requirements.txt
+py -3.10 -m venv venv
 ```
+
+Activa el entorno virtual:
+- En Windows (cmd):
+   ```cmd
+   venv\Scripts\activate
+   ```
+- En bash:
+   ```bash
+   source venv/Scripts/activate
+   ```
+
+### Dependencias
+Instala las siguientes librerías con versiones específicas:
+
+```bash
+pip install tensorflow==2.9.3 pillow==10.0.0 numpy==1.24.4 discord python-dotenv
+```
+
+### Token de Discord y archivo .env
+Para manejar el token de Discord de forma segura:
+1. Instala `python-dotenv` (incluido arriba).
+2. Crea un archivo llamado `.env` en la raíz del proyecto.
+3. Dentro de `.env`, coloca tu token así:
+    ```env
+    DISCORD_TOKEN=tu_token_aqui
+    ```
+El script leerá automáticamente el token usando la librería dotenv.
 
 ---
 
